@@ -1,0 +1,8 @@
+- picture : string
+- lastName : string
+- surName : string
+- email : string
+- Campus : string
+- promo : date
+- technology : string 
+- professional experience : string
